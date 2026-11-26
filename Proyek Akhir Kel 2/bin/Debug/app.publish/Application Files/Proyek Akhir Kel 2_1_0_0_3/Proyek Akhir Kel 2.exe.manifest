@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="Proyek Akhir Kel 2.exe" version="1.0.0.3" publicKeyToken="aa572223e71c1f9e" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="Proyek Akhir Kel 2" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="Proyek Akhir Kel 2.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Proyek Akhir Kel 2.exe" size="2490864">
+      <assemblyIdentity name="Proyek Akhir Kel 2" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>uGmoaVgrT9KRsF8W/CdjrxoMKjGpl+KPN0MZlhXzbNw=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="Proyek Akhir Kel 2.exe.config" size="189">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>R+Wg8QGvQVHX8T0ta/qbhH1bXkqY0fRnS3wBV3J0bN8=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=DESKTOP-T7T2T63\BAMBANG" issuerKeyHash="6299b663a7679962afd6cd05257233a7511c096b" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>yTcOHY2O1a9uPCqJIc9IsNinoWn/EPrUWalHfOiqTwc=</DigestValue></Reference></SignedInfo><SignatureValue>UqH/L+kdT3zYcj9wNB5MFXjXn4xM9YfelYGep4J89bJk/KpFtl+efeoe10mvnOMerEPQBwabtCQJo57ivsdHxJLxboQT9NGAZon/e5Enruop8h06sQq/ULGEp5o74Gd+r4x9Mn90Tgf5E18/VCtQCHWYfUj10moIHZ5RUSGfq5U=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>qyaeNI1VInqnsYO3YEE/8a/B1eCxY7uyh2hhzwUbGsXFnnN4AKIb04Pkv0efniMxRQ0HS05gPjUryMO9N+IWr7A4ZK281+bfVYHTeBKPxrySVYYubynfdD/4IVn9xt6qkhPyI6e9Enl64+ZL1LpzVd234TaJCTyUFZ4/prtsrDE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="074faae87c47a959d4fa10ff69a1a7d8b048cf21892a3c6eafd58e8d1d0e37c9" Description="" Url=""><as:assemblyIdentity name="Proyek Akhir Kel 2.exe" version="1.0.0.3" publicKeyToken="aa572223e71c1f9e" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=DESKTOP-T7T2T63\BAMBANG</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>vFUuNZfup6oj9HS4HjKp5T6bhRnrTvAVt2K61+Sr7B8=</DigestValue></Reference></SignedInfo><SignatureValue>Z+WDSApbLfxo7oLOhotziZTYeOToEqhKu6lUBO3+xxB6QLV9hOM6RWZLa4blR+djSHKBikvx6oUwd39hw6LuxxcoF0+ZKFQ/NDBKUGaBUOK4kyLfDXWmUfRLuAJAUJEDQeAldqltgzIkV15fCneH9TGja6H3RhMOaBt/5n+7d2E=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>qyaeNI1VInqnsYO3YEE/8a/B1eCxY7uyh2hhzwUbGsXFnnN4AKIb04Pkv0efniMxRQ0HS05gPjUryMO9N+IWr7A4ZK281+bfVYHTeBKPxrySVYYubynfdD/4IVn9xt6qkhPyI6e9Enl64+ZL1LpzVd234TaJCTyUFZ4/prtsrDE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB9TCCAV6gAwIBAgIQYZBb6z8cB4pHkhgmLYPkXjANBgkqhkiG9w0BAQsFADA5MTcwNQYDVQQDHi4ARABFAFMASwBUAE8AUAAtAFQANwBUADIAVAA2ADMAXABCAEEATQBCAEEATgBHMB4XDTI2MTEyNDAxMjc0M1oXDTI3MTEyNDA3Mjc0M1owOTE3MDUGA1UEAx4uAEQARQBTAEsAVABPAFAALQBUADcAVAAyAFQANgAzAFwAQgBBAE0AQgBBAE4ARzCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEAqyaeNI1VInqnsYO3YEE/8a/B1eCxY7uyh2hhzwUbGsXFnnN4AKIb04Pkv0efniMxRQ0HS05gPjUryMO9N+IWr7A4ZK281+bfVYHTeBKPxrySVYYubynfdD/4IVn9xt6qkhPyI6e9Enl64+ZL1LpzVd234TaJCTyUFZ4/prtsrDECAwEAATANBgkqhkiG9w0BAQsFAAOBgQB8MtAYiEExH8q+uAkDmujOM3OqRUWP706UV3WcVq00K5xuxjgnoYlXzB2YWPG51qPGU22cWewzSTqO3cY5a5Zna7Jq2fK3aDy1lTSIEfb4hk0B4do5uu1jOv9hAel24/ZWtp/CA29bSVET1OcxvOe9JiihIZKa7jqQUG4YTjH5JQ==</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>

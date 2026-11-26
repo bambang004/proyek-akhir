@@ -1,0 +1,19 @@
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\bin\Debug\Proyek Akhir Kel 2.exe.config
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\bin\Debug\Proyek Akhir Kel 2.exe
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\bin\Debug\Proyek Akhir Kel 2.pdb
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\obj\Debug\Proyek Akhir Kel 2.csproj.AssemblyReference.cache
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\obj\Debug\Proyek_Akhir_Kel_2.Form1.resources
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\obj\Debug\Proyek_Akhir_Kel_2.Properties.Resources.resources
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\obj\Debug\Proyek Akhir Kel 2.csproj.GenerateResource.cache
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\obj\Debug\Proyek Akhir Kel 2.csproj.CoreCompileInputs.cache
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\obj\Debug\Proyek Akhir Kel 2.exe
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\obj\Debug\Proyek Akhir Kel 2.pdb
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\obj\Debug\Proyek Akhir Kel 2.exe.config
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\obj\Debug\Proyek_Akhir_Kel_2.Dashboard.resources
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\obj\Debug\Proyek_Akhir_Kel_2.Today.resources
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\obj\Debug\Proyek_Akhir_Kel_2.LihatCatatan.resources
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\obj\Debug\Proyek_Akhir_Kel_2.Fokus.resources
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\bin\Debug\Proyek Akhir Kel 2.exe.manifest
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\bin\Debug\Proyek Akhir Kel 2.application
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\obj\Debug\Proyek Akhir Kel 2.exe.manifest
+C:\PROJEK AKHIR KELOMPOK 2\Proyek Akhir Kel 2\obj\Debug\Proyek Akhir Kel 2.application
